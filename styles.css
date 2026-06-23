@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: #F5D04E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.card{
+    background-color: white;
+    height: 60%;
+    max-width: 400px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 0px 0px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+
+#Banner{
+    border-radius: 16px;
+    width: 94%;
+    margin: 10px;
+    height: 35%;
+}
+
+
+.card span{
+    display: flex;
+    justify-content: center;
+    border-radius: 5px;
+    background-color: #F5D04E;
+    color: black;
+    font-weight: bold;
+    width: 80px;
+    margin-left: 10px;
+    padding: 5px;
+}
+
+.card h2{
+    margin: 10px;
+    font-size: larger;
+    cursor: pointer;
+    
+}
+
+h2:hover{
+    color: #F5D04E;
+}
+
+.card>p{
+    margin: 10px;
+   
+}
+
+.boss{
+    color: #545353;
+    font-weight: lighter;
+    
+}
+
+footer{
+    display: flex;
+}
+
+footer p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+#avatar{
+    width: 50px;
+    border-radius: 50px;
+    margin: 10px;
+}
+
